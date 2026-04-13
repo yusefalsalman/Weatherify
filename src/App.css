@@ -1,38 +1,84 @@
 .App {
-  text-align: center;
+  font-family: IBM;
+  background: radial-gradient(circle at top right, #2c344a, #1a1e29 60%);
 }
+/* Details */
+.card-item {
+  padding: 15px;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.card-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+.details {
+  padding: 15px;
+}
+/* === Details === */
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+  background-color: #413d5a;
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+::-webkit-scrollbar-thumb {
+  background-color: #5a5a66;
+  border-radius: 4px;
 }
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+/* === Scrollbar === */
+/* Other Days */
+.otherDays {
+  padding: 15px;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
-
-.App-link {
-  color: #61dafb;
+.otherDays:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
 }
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* === Other Days === */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  padding: 0;
 }
+.info p {
+  margin: 5px 0;
+  font-size: 19px;
+  color: rgb(160, 159, 232);
+}
+/* Fonts */
+@font-face {
+  font-family: IBM;
+  src: url("../public/fonts/IBMPlexSansArabic-ExtraLight.ttf");
+  font-weight: 200;
+}
+@font-face {
+  font-family: IBM;
+  src: url("../public/fonts/IBMPlexSansArabic-Light.ttf");
+  font-weight: 300;
+}
+@font-face {
+  font-family: IBM;
+  src: url("../public/fonts/IBMPlexSansArabic-Medium.ttf");
+  font-weight: 500;
+}
+@font-face {
+  font-family: IBM;
+  src: url("../public/fonts/IBMPlexSansArabic-Regular.ttf");
+  font-weight: 400;
+}
+@font-face {
+  font-family: IBM;
+  src: url("../public/fonts/IBMPlexSansArabic-Bold.ttf");
+  font-weight: 600;
+}
+/* === Fonts === */
